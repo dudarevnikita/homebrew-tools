@@ -5,21 +5,21 @@
 class Ctxlog < Formula
   desc "Lightweight CLI coordination journal for AI agent sessions"
   homepage "https://github.com/dudarievmykyta/ctxlog"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.2/ctxlog_0.4.2_darwin_amd64.tar.gz"
-      sha256 "b4edf0ef5adf3dd12388595bce2fa0b03aef3a2a5a33a25c793f82be2c4e400e"
+      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.3/ctxlog_0.4.3_darwin_amd64.tar.gz"
+      sha256 "7a01d0cef3daaf83b9f184cdbf03d49c9498aaab7f6082d87785b5e7f08fa3ce"
 
       define_method(:install) do
         bin.install "ctxlog"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.2/ctxlog_0.4.2_darwin_arm64.tar.gz"
-      sha256 "b0623b3f7d72207e037bc80ab8e52935564247a4ae9ebdc30b8857eff7838037"
+      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.3/ctxlog_0.4.3_darwin_arm64.tar.gz"
+      sha256 "0328f99ad7193d662c00c81930cd984ff12b574c96f21b9fbb800602fa12e444"
 
       define_method(:install) do
         bin.install "ctxlog"
@@ -29,15 +29,15 @@ class Ctxlog < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.2/ctxlog_0.4.2_linux_amd64.tar.gz"
-      sha256 "8ebe743b51c2f7e55a4ad3ad8a09548003a91721974128288628ff3a58236549"
+      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.3/ctxlog_0.4.3_linux_amd64.tar.gz"
+      sha256 "913e7ca0a09b7bdfb34d9e1a2d3b5758248e73ea219e31b8bd6aaa6b994cb658"
       define_method(:install) do
         bin.install "ctxlog"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.2/ctxlog_0.4.2_linux_arm64.tar.gz"
-      sha256 "194bab1a1328344ac1c8e80deaf18f7165ac9cbbd72a72e82b40aa137463d16b"
+      url "https://github.com/dudarievmykyta/ctxlog/releases/download/v0.4.3/ctxlog_0.4.3_linux_arm64.tar.gz"
+      sha256 "bb80f58bd537c750553ef0b19067ea64df46e85680cc905a6c5445ee06434982"
       define_method(:install) do
         bin.install "ctxlog"
       end
